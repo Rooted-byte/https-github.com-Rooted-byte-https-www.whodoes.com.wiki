@@ -1,5 +1,6 @@
-Philippines' Taal Volcano Eruption Spews Lava and Coats Manila
-With Ash
+**PHILIPPINES**
+**Taal Volcano Eruption**
+**Spews Lava and Coats Manila With Ash**
 
 (TAGAYTAY, Philippines) — Red-hot lava gushed out of a Philippine volcano Monday after a sudden eruption of ash and steam that forced villagers to flee and shut down Manila’s international airport, offices and schools.
 
